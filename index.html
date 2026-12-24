@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>REVIVA, nettoyage auto, canapé et matelas</title>
+<meta name="description" content="REVIVA Wash &amp; Clean : nettoyage de voitures, canapés et matelas. Réservez sur WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+<canvas id="eau" aria-hidden="true"></canvas>
+<div class="w">
+<div class="logo"><img src="media/logo.png" alt="REVIVA : nettoyage auto, canapés et matelas"></div>
+<h1>Un coup d’eau, et tout revit.</h1>
+<p>Voiture, canapé, matelas : choisissez, réservez, nous confirmons sur WhatsApp.</p>
+<a class="btn" href="#resa">Réserver un rendez-vous</a>
+</div>
+</header>
+<main class="w">
+<section>
+<h2>Avant et après</h2>
+<div class="g"><figure><img src="media/avant.jpg" alt="Canapé avant nettoyage" loading="lazy"><figcaption>Canapé avant nettoyage</figcaption></figure><figure><img src="media/apres.jpg" alt="Le même canapé après" loading="lazy"><figcaption>Le même canapé après</figcaption></figure></div>
+<h2>Notre équipe à l’œuvre</h2>
+<div class="g"><figure><video src="media/video1.mp4" poster="media/video1.jpg" controls muted playsinline preload="none"></video><figcaption>Nettoyage d’un coussin</figcaption></figure><figure><video src="media/video2.mp4" poster="media/video2.jpg" controls muted playsinline preload="none"></video><figcaption>En pleine intervention</figcaption></figure></div>
+<h2>Nos interventions</h2>
+<div class="g"><figure><img src="media/gris.jpg" alt="Canapé en tissu" loading="lazy"><figcaption>Canapé en tissu</figcaption></figure><figure><img src="media/bleu.jpg" alt="Canapé en velours" loading="lazy"><figcaption>Canapé en velours</figcaption></figure><figure><img src="media/voiture.jpg" alt="Véhicule à nettoyer" loading="lazy"><figcaption>Véhicule à nettoyer</figcaption></figure></div>
+</section>
+<form id="resa">
+<h2>Nos tarifs</h2>
+<p>Indiquez la quantité pour chaque service souhaité.</p>
+<div id="services"></div>
+<p id="total" aria-live="polite">Total estimé : 0 FCFA</p>
+<h2>Votre rendez-vous</h2>
+<div class="f">
+<label>Nom<input id="nom" required autocomplete="name"></label>
+<label>Téléphone<input id="tel" type="tel" required autocomplete="tel"></label>
+<label>Date<input id="date" type="date" required></label>
+<label>Heure<select id="heure" required></select></label>
+<label>Quartier ou adresse<input id="lieu" required></label>
+</div>
+<p id="msg" role="status"></p>
+<button class="btn">Envoyer sur WhatsApp</button>
+</form>
+</main>
+<footer><div class="w">REVIVA, nettoyage de voitures, canapés et matelas.<br>Appelez-nous : <a href="tel:+24165521272" style="color:inherit">065 52 12 72</a></div></footer>
+<script src="script.js"></script>
+<script src="water.js"></script>
+</body>
+</html>
