@@ -21,11 +21,11 @@
 <main class="w">
 <section>
 <h2>Avant et après</h2>
-<div class="g"><figure><img src="media/avant.jpg" alt="Canapé avant nettoyage" loading="lazy"><figcaption>Canapé avant nettoyage</figcaption></figure><figure><img src="media/apres.jpg" alt="Le même canapé après" loading="lazy"><figcaption>Le même canapé après</figcaption></figure></div>
+<div class="g"><figure><img src="media/avant.jpg" alt="Canapé avant nettoyage" loading="lazy"><figcaption>Canapé avant nettoyage</figcaption></figure><figure><img src="media/apres.jpg" alt="Le même canapé après" loading="lazy"><figcaption>Le même canapé après</figcaption></figure><figure><img src="media/interieur-avant.jpg" alt="Intérieur de voiture avant" loading="lazy"><figcaption>Intérieur de voiture avant</figcaption></figure><figure><img src="media/interieur-apres.jpg" alt="Intérieur de voiture après" loading="lazy"><figcaption>Intérieur de voiture après</figcaption></figure></div>
 <h2>Notre équipe à l’œuvre</h2>
-<div class="g"><figure><video src="media/video1.mp4" poster="media/video1.jpg" controls muted playsinline preload="none"></video><figcaption>Nettoyage d’un coussin</figcaption></figure><figure><video src="media/video2.mp4" poster="media/video2.jpg" controls muted playsinline preload="none"></video><figcaption>En pleine intervention</figcaption></figure></div>
+<div class="g"><figure><video src="media/video1.mp4" poster="media/video1.jpg" controls muted playsinline preload="none"></video><figcaption>Nettoyage d’un coussin</figcaption></figure><figure><video src="media/video2.mp4" poster="media/video2.jpg" controls muted playsinline preload="none"></video><figcaption>En pleine intervention</figcaption></figure><figure><video src="media/video3.mp4" poster="media/video3.jpg" controls muted playsinline preload="none"></video><figcaption>Brossage d’un canapé</figcaption></figure><figure><video src="media/video4.mp4" poster="media/video4.jpg" controls muted playsinline preload="none"></video><figcaption>Lavage d’un intérieur de voiture</figcaption></figure><figure><video src="media/video5.mp4" poster="media/video5.jpg" controls muted playsinline preload="none"></video><figcaption>Canapé après nettoyage</figcaption></figure></div>
 <h2>Nos interventions</h2>
-<div class="g"><figure><img src="media/gris.jpg" alt="Canapé en tissu" loading="lazy"><figcaption>Canapé en tissu</figcaption></figure><figure><img src="media/bleu.jpg" alt="Canapé en velours" loading="lazy"><figcaption>Canapé en velours</figcaption></figure><figure><img src="media/voiture.jpg" alt="Véhicule à nettoyer" loading="lazy"><figcaption>Véhicule à nettoyer</figcaption></figure></div>
+<div class="g"><figure><img src="media/gris.jpg" alt="Canapé en tissu" loading="lazy"><figcaption>Canapé en tissu</figcaption></figure><figure><img src="media/bleu.jpg" alt="Canapé en velours" loading="lazy"><figcaption>Canapé en velours</figcaption></figure><figure><img src="media/voiture.jpg" alt="Véhicule à nettoyer" loading="lazy"><figcaption>Véhicule à nettoyer</figcaption></figure><figure><img src="media/chaise.jpg" alt="Méridienne en tissu" loading="lazy"><figcaption>Méridienne en tissu</figcaption></figure></div>
 </section>
 <form id="resa">
 <h2>Nos tarifs</h2>
@@ -40,6 +40,8 @@
 <label>Heure<select id="heure" required></select></label>
 <label>Quartier ou adresse<input id="lieu" required></label>
 </div>
+<label class="desc">Description du service demandé (facultatif)
+<textarea id="desc" rows="4" maxlength="500" placeholder="Ex. : taches sur le canapé, type de voiture, précisions sur l’adresse…"></textarea></label>
 <p id="msg" role="status"></p>
 <button class="btn">Envoyer sur WhatsApp</button>
 </form>

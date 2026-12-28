@@ -29,7 +29,7 @@ $("resa").addEventListener("submit", e => {
   if (!choix.length) return $("msg").textContent = "Indiquez une quantité pour au moins un service.";
   if (new Date($("date").value + "T" + $("heure").value) < new Date())
     return $("msg").textContent = "Ce créneau est déjà passé. Choisissez-en un autre.";
-  const texte = `Bonjour, je souhaite réserver.\nServices : ${choix.join(", ")}\nTotal estimé : ${fcfa(total())}\nDate : ${$("date").value.split("-").reverse().join("/")} à ${$("heure").value}\nNom : ${$("nom").value}\nTéléphone : ${$("tel").value}\nAdresse : ${$("lieu").value}`;
+  const texte = `Bonjour, je souhaite réserver.\nServices : ${choix.join(", ")}\nTotal estimé : ${fcfa(total())}\nDate : ${$("date").value.split("-").reverse().join("/")} à ${$("heure").value}\nNom : ${$("nom").value}\nTéléphone : ${$("tel").value}\nAdresse : ${$("lieu").value}${$("desc").value.trim() ? "\nDescription : " + $("desc").value.trim() : ""}`;
   const url = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texte)}`;
   $("msg").innerHTML = `Demande prête. <a href="${url}" target="_blank" rel="noopener" style="color:var(--main)">Ouvrir WhatsApp</a> et appuyez sur Envoyer.`;
   window.open(url, "_blank", "noopener");
